@@ -1,3 +1,4 @@
+
 export const PROFILE = {
   name: 'Eyerusalem Mesfin',
   shortName: 'Eyerusalem M.',
@@ -9,19 +10,19 @@ export const PROFILE = {
   location: 'Ethiopia',
   institution: 'Bahir Dar Institute of Technology (BiT)',
   photoPath: '/assets/profile.png',
-  cvPath: null, // Set to '/assets/cv.pdf' when a CV file is ready to connect
+  cvPath: '/assets/Eyerusalem_Mesfin_CV.pdf',
   email: 'eyum0553@gmail.com',
   github: 'https://github.com/Jerrymesfin',
   linkedin: 'https://www.linkedin.com/in/eyerusalem-mesfin-671379360',
- 
 
-heroIntro:
-  'I build practical web applications that solve real-world problems, combining modern frontend technologies, backend development, and AI-assisted tools to turn ideas into working solutions.',
+  heroIntro:
+    'I build practical web applications that solve real-world problems, combining modern frontend technologies, backend development, and AI-assisted tools to turn ideas into working solutions.',
 
   aboutParagraphs: [
     'I am a fourth-year Software Engineering student at Bahir Dar Institute of Technology (BiT) in Ethiopia, interested in building practical digital solutions through web development, artificial intelligence, and modern technologies.',
     'I develop full-stack applications with AI-assisted development tools while continuously strengthening my technical foundation, problem-solving ability, and independence as an aspiring full-stack developer.',
   ],
+
   interests: [
     'Full-Stack Web Development',
     'React Development',
@@ -128,17 +129,16 @@ export const INTEREST_CATEGORIES = [
   },
 ];
 
-
 export const NAV_LINKS = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
   { label: 'Skills', href: '#skills' },
- { label: 'Projects', href: '#projects' },
+  { label: 'Projects', href: '#projects' },
   { label: 'Experience', href: '#experience' },
+  { label: 'Education', href: '#education' },
   { label: 'Certificates', href: '#certificates' },
   { label: 'Contact', href: '#contact' },
 ];
-
 
 export const HERO_HIGHLIGHTS = [
   {
@@ -169,45 +169,59 @@ export const HERO_HIGHLIGHTS = [
 
 export const SKILL_GROUPS = [
   {
-    id: 'web-frontend',
-    title: 'Web & Frontend Development',
+    id: 'frontend-development',
+    title: 'Frontend Development',
     description:
-      'Core technologies I use to build clean, responsive user interfaces and modern web experiences.',
+      'Technologies I use to build responsive, interactive, and user-friendly web interfaces.',
     items: [
       'JavaScript',
       'React',
-      'HTML5 & CSS3',
+      'HTML5',
+      'CSS3',
       'Tailwind CSS',
       'Vite',
       'Responsive Design',
     ],
   },
   {
-    id: 'fullstack-engineering',
-    title: 'Full-Stack & Engineering Focus',
+    id: 'backend-development',
+    title: 'Backend & Database Development',
     description:
-      'Foundational areas I am actively developing and applying across academic and personal projects.',
+      'Technologies and tools I have applied in developing full-stack web applications.',
     items: [
-      'Full-Stack Development',
-      'AI-Assisted Development',
-      'Web Security',
-      'Mobile Application Development',
+      'Node.js',
+      'Express.js',
+      'MySQL',
+      'REST API Integration',
+      'Database Design',
     ],
   },
   {
-    id: 'learning-interests',
-    title: 'AI & Continuous Growth',
+    id: 'tools-workflow',
+    title: 'Development Tools & Practices',
     description:
-      'Key areas driving my technical curiosity, problem-solving practice, and future engineering goals.',
+      'Tools and development approaches I use throughout my software development workflow.',
     items: [
-      'Artificial Intelligence',
-      'Practical Digital Solutions',
-      'Software Engineering Fundamentals',
+      'Git',
+      'GitHub',
+      'VS Code',
+      'AI-Assisted Development',
       'Problem Solving',
     ],
   },
+  {
+    id: 'interests',
+    title: 'Technical Interests',
+    description:
+      'Areas I am exploring and continuously developing my knowledge in.',
+    items: [
+      'Artificial Intelligence',
+      'Web Security',
+      'Mobile Application Development',
+      'Software Architecture',
+    ],
+  },
 ];
-
 
 export const PROJECTS = [
   {
@@ -221,10 +235,11 @@ export const PROJECTS = [
     technologies: [
       'React',
       'Vite',
+      'JavaScript',
       'Node.js',
       'Express.js',
       'MySQL',
-      'REST API',
+      'REST APIs',
     ],
     githubUrl: 'https://github.com/Jerrymesfin/PharmaLink-Ethiopia',
     detailsSections: [
@@ -332,16 +347,13 @@ export const PROJECTS = [
       },
     ],
   },
-
-
-
   {
     id: 'efoy',
     name: 'Efoy (እፎይ)',
     featured: false,
     category: 'Mobile Application · Team Project',
     summary:
-      'An offline-first point-of-sale and business management application designed for Ethiopian retailers. It supports sales, inventory management, expense tracking, and profit reporting. I participated as a team member during a 12-day acceleration program in Addis Ababa.',
+      'An offline-first point-of-sale and business management application designed for Ethiopian retailers. The team project was selected for a 12-day FinWise Acceleration Program in Addis Ababa, Ethiopia.',
     technologies: [
       'Flutter',
       'Dart',
@@ -353,25 +365,24 @@ export const PROJECTS = [
       {
         label: 'Project Overview',
         value:
-          'Efoy is designed to help Ethiopian shop owners manage daily business operations using an offline-first mobile application.',
+          'Efoy is a team-developed mobile application focused on helping businesses manage everyday operations through a practical digital solution.',
       },
       {
         label: 'Key Features',
         value:
-          'Point-of-sale operations, inventory tracking, credit and receivables, expense management, profit tracking, and business reports.',
+          'Point-of-sale functionality, business operations support, and offline-first data handling.',
       },
       {
-        label: 'My Involvement',
+        label: 'Recognition',
         value:
-          'Participated as a team member in a 12-day acceleration program in Addis Ababa, contributing to the team project.',
+          'The team project was selected for a 12-day FinWise Acceleration Program in Addis Ababa, Ethiopia.',
       },
       {
         label: 'Technology',
         value:
-          'Flutter and Dart, with Isar for local data storage and Riverpod for state management.',
-      
-        },
-        ],
+          'Built with Flutter and Dart, using Isar for local data storage and Riverpod for state management.',
+      },
+    ],
   },
 ];
 
@@ -383,7 +394,7 @@ export const EXPERIENCES = [
     location: 'Remote',
     period: 'July 10 – August 10, 2026',
     summary:
-      'Completed the CodeAlpha Full Stack Development Internship, gaining practical experience through hands-on software development tasks and projects while strengthening my full-stack development skills.',
+      'Completed a remote Full Stack Development Internship involving hands-on development tasks and practical projects using web technologies. Strengthened my experience in frontend development, backend integration, database operations, and building functional web applications.',
   },
   {
     id: 'finwise',
@@ -394,13 +405,22 @@ export const EXPERIENCES = [
     summary:
       'Participated in a 12-day FinWise Acceleration Bootcamp focused on fintech ecosystems, design thinking, lean startup validation, digital payments, cybersecurity, regulatory compliance, market growth strategies, and investment readiness.',
   },
+  {
+    id: 'glow-productions',
+    title: 'Marketing Manager',
+    organization: 'Glow Productions P.L.C.',
+    location: 'Ethiopia',
+    period: 'Present',
+    summary:
+      'Manage social media marketing and brand promotion activities, contributing to the company’s online presence and marketing initiatives.',
+  },
 ];
 
-
 export const EDUCATION = {
-  degree: 'Fourth-Year Software Engineering Student',
+  degree: 'Bachelor of Science in Software Engineering (Fourth Year)',
   institution: 'Bahir Dar Institute of Technology (BiT)',
-  location: 'Ethiopia',
+  location: 'Bahir Dar, Ethiopia',
   period: 'Undergraduate Program',
-  note: 'Studying Software Engineering at Bahir Dar Institute of Technology (BiT), with strong interest in Full-Stack Web Development, React Development, Artificial Intelligence, Web Security, and Mobile Application Development.',
+  note:
+    'Pursuing a degree in Software Engineering, with a focus on software development fundamentals and practical digital solutions. My technical interests include Full-Stack Web Development, React, Artificial Intelligence, Web Security, and Mobile Application Development.',
 };

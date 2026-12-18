@@ -9,7 +9,7 @@ export default function Education() {
       <div className="max-w-6xl mx-auto px-5 sm:px-8">
         <SectionHeading
           eyebrow="Education"
-          title="Academic background"
+          title="Academic Background"
           subtitle="Building a rigorous software engineering foundation at Bahir Dar Institute of Technology."
         />
 
